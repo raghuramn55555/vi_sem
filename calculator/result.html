@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Result</title>
+</head>
+<body>
+  <fieldset>
+    <legend><h2>Calculation Result</h2></legend>
+  <div id="output"></div>
+
+  </fieldset>
+  
+  <script>
+    const p = localStorage.getItem("principal");
+    const t = localStorage.getItem("time");
+    const r = localStorage.getItem("rate");
+    const si = localStorage.getItem("si");
+    const total=localStorage.getItem("total");
+
+    document.getElementById("output").innerHTML = `
+      <p>Principal: ${p}</p>
+      <p>Time: ${t} years</p>
+      <p>Rate: ${r}%</p>
+      <p><strong>Simple Interest: ${si}</strong></p>
+      <p><strong>Total Amount to be Paid : ${total}</strong></p>
+    `;
+  </script>
+</body>
+</html>

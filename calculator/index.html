@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Interest Calculator</title>
+  <style>
+    span {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <form id="calcForm" action="result.html">
+    <fieldset>
+      <legend>Simple Interest Calculator</legend>
+      <pre>
+      <h3 style="display: inline-block;">Enter The Principal:               </h3><input type="number" id="p"/><br>
+      <span id="perror"></span>
+      
+      <h3 style="display: inline-block;">Enter The Time (days):            </h3><input type="number" id="t"/><br>
+      <span id="terror"></span>
+      
+      <h3 style="display: inline-block;">Enter The Rate Of Interest (%):    </h3><input type="number" id="r"/><br>
+      <span id="rerror"></span>
+      </pre>
+      <button type="submit">Calculate</button>
+    </fieldset>
+  </form>
+
+  <script src="index.js"></script>
+</body>
+</html>

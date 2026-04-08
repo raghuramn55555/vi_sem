@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Rendering</title>
+</head>
+<body>
+    <h1>Data from Backend</h1>
+
+    <h2>Item List</h2>
+    <ul>
+        {% for item in items %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Users</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+        {% for user in users %}
+        <tr>
+            <td>{{ user.name }}</td>
+            <td>{{ user.email }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    {% if is_logged_in %}
+        <p>Welcome back!</p>
+    {% else %}
+        <p>Please login</p>
+    {% endif %}
+</body>
+</html>

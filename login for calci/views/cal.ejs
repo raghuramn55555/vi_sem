@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Interest Calculator</title>
+  <style>
+    span {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+    <h1>Hello <%= name %>!!</h1>
+  <form id="calcForm" action="/resu" method="post" style="text-align: center;height: 500px;width: 500px;margin-left: 500px;">
+  <fieldset>
+    <legend>Simple Interest Calculator</legend><br><br><br>
+    <label>Principal:</label>
+    <input type="number" name="p" required><br><br><br>
+    <label>Time (days):</label>
+    <input type="number" name="t" required><br><br><br>
+    <label>Rate (%):</label>
+    <input type="number" name="r" required><br><br><br>
+    <button type="submit">Calculate</button>
+  </fieldset>
+</form>
+</body>
+</html>

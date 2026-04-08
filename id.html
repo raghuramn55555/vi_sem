@@ -1,0 +1,257 @@
+<!-- <html>
+	<head>
+		<link type="text/css" rel="stylesheet" href="style.css" />
+	</head>
+	<body >
+		<div style="text-align: center;" class="id">
+			<div class="top" style="margin: 0%;">
+				<img src="logo.jpg.png" alt="gmr" height="50px"/>
+				<div>
+					<h5 style="margin-left: 0px;">GMRIT - RAJAM<br>
+					ACCREDITED BY NBA & NAAC</h5>
+				</div>
+				<img src="logo2.jpg" alt="gmr" height="75px" style="margin-top: 0%;"/>
+			</div>
+			<h3 style="margin: 0%;"> An Autonomous Institute Affiliated to JNTU-GV</H3>
+			<div class="photo">
+				<img src="id.jpeg" alt="id" /><br>
+				<h2>N RAGHU RAM</H2>
+			</DIV>
+			<div style="">
+			<h4 style="margin-left: 20px;">
+			JNTU NO		: 23341A05H1 <BR>
+			Branch		: CSE<BR>
+			Batch		: 2023-2027<br>
+			Contact No	: 7569851010<br>
+			</h4>
+			</div>
+			<img src="id.jpg" alt="id"/><br>
+			<p>PRINCIPAL</p>
+		</div>
+	</body>
+</html> -->
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        /* General Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Main Card Container */
+        .id-card {
+            background-color: white;
+            width: 350px;
+            height: 550px; /* Adjusted height to look realistic */
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top Header Section */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 10px 5px 10px;
+        }
+
+        .logo-left, .logo-right {
+            width: 40px; /* Adjust based on your actual image ratio */
+            height: auto;
+        }
+
+        .header-text {
+            text-align: center;
+            flex-grow: 1;
+        }
+
+        .header-text h1 {
+            font-size: 18px;
+            color: #2c3e50; /* Dark blue/grey */
+            font-weight: 800;
+            margin-bottom: 2px;
+        }
+
+        .header-text p {
+            font-size: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        /* Subheader Text */
+        .sub-header {
+            text-align: center;
+            font-size: 10px;
+            color: #333;
+            margin-bottom: 15px;
+            width: 100%;
+            font-weight: 500;
+        }
+
+        /* Photo Section */
+        .photo-container {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .student-photo {
+            width: 110px;
+            height: 130px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            background-color: #fcebd9; /* Fallback color matching the image */
+        }
+
+        /* Name Section */
+        .student-name {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #000;
+            margin-bottom: 15px;
+        }
+
+        /* Details Section - USING GRID FOR PERFECT ALIGNMENT */
+        .details-grid {
+            display: grid;
+            /* Three columns: Label, Colon, Value */
+            grid-template-columns: 85px 10px 1fr; 
+            width: 85%;
+            margin: 0 auto; /* Center the grid in the card */
+            font-size: 14px;
+            font-weight: 600;
+            color: #1a1a1a;
+            row-gap: 6px; /* Space between rows */
+        }
+
+        .label {
+            text-align: left;
+            color: #333;
+        }
+
+        .colon {
+            text-align: center;
+        }
+
+        .value {
+            text-align: left;
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* Footer Section */
+        .footer {
+            margin-top: auto; /* Pushes footer to bottom */
+            padding-bottom: 0;
+            position: relative;
+        }
+
+        .signature-block {
+            text-align: right;
+            padding-right: 20px;
+            margin-bottom: 5px;
+        }
+
+        .signature-img {
+            height: 30px;
+            display: block;
+            margin-left: auto;
+            margin-right: 0;
+        }
+
+        .principal-text {
+            font-size: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .orange-bar {
+            background-color: #e65100; /* Dark Orange */
+            height: 12px;
+            width: 100%;
+        }
+
+        /* Watermark background (Optional - to match the faint logo behind text) */
+        .watermark {
+            position: absolute;
+            bottom: 50px;
+            left: 20px;
+            opacity: 0.1;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="id-card">
+        <div class="header">
+            <img src="logo.jpg.png" alt="Logo L" class="logo-left"> 
+            
+            <div class="header-text">
+                <h1>GMRIT - RAJAM</h1>
+                <p>ACCREDITED BY NBA & NAAC</p>
+            </div>
+            
+            <img src="logo2.jpg" alt="Logo R" class="logo-right"> 
+        </div>
+
+        <div class="sub-header">An Autonomous Institute Affiliated to JNTU-GV</div>
+
+        <div class="photo-container">
+            <img src="id.jpeg" alt="Student Photo" class="student-photo">
+        </div>
+
+        <div class="student-name">N RAGHU RAM</div>
+
+        <div class="details-grid">
+            <div class="label">JNTU No</div>
+            <div class="colon">:</div>
+            <div class="value">23341A05H1</div>
+
+            <div class="label">Branch</div>
+            <div class="colon">:</div>
+            <div class="value">CSE</div>
+
+            <div class="label">Batch</div>
+            <div class="colon">:</div>
+            <div class="value">2023 - 2027</div>
+
+            <div class="label">Contact No</div>
+            <div class="colon">:</div>
+            <div class="value">7569851010</div>
+        </div>
+
+        <img src="logo2.jpg" class="watermark" width="100">
+
+        <div class="footer">
+            <div class="signature-block">
+                <img src="id.jpg" alt="Signature" class="signature-img">
+                <p class="principal-text">PRINCIPAL</p>
+            </div>
+            <div class="orange-bar"></div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+.top {
+    display: flex;
+    flex-wrap:wrap;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+.photo {
+    margin-top: 10px;
+    text-align: center;
+    justify-content: center;
+}
+
+.ribbon {
+    background-color: orange;
+    height: 20px;
+    width: auto;
+}
+
+.sign {
+    text-align: right;
+}
+
+.id{
+	height: 1000px;
+	width: 400px;
+}

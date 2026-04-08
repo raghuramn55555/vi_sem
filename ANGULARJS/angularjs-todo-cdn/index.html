@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="todoApp">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple TODO (AngularJS)</title>
+</head>
+<body ng-controller="TodoController">
+
+  <h1>TODO List</h1>
+
+  <input type="text" ng-model="newTodo" placeholder="Add a task">
+  <button ng-click="addTodo()">Add</button>
+
+  <ul>
+    <li ng-repeat="todo in todos">
+      {{ todo }}
+      <button ng-click="removeTodo($index)">X</button>
+    </li>
+  </ul>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
