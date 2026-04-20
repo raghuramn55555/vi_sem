@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>Exp 15 - Student List</title></head>
+<body>
+  <h1>Student Database</h1>
+  <a href="/add/">+ Add Student</a>
+  <table border="1" cellpadding="8" style="margin-top:12px">
+    <tr><th>ID</th><th>Name</th><th>Age</th><th>Actions</th></tr>
+    {% for s in students %}
+    <tr>
+      <td>{{ s.id }}</td>
+      <td>{{ s.name }}</td>
+      <td>{{ s.age }}</td>
+      <td>
+        <a href="/edit/{{ s.id }}/">Edit</a> |
+        <a href="/delete/{{ s.id }}/" onclick="return confirm('Delete?')">Delete</a>
+      </td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="4">No students yet.</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>

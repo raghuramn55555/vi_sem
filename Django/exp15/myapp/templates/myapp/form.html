@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ action }} Student</title></head>
+<body>
+  <h1>{{ action }} Student</h1>
+  <form method="post">
+    {% csrf_token %}
+    <label>Name: <input type="text" name="name" value="{{ student.name }}"></label><br><br>
+    <label>Age:  <input type="number" name="age" value="{{ student.age }}"></label><br><br>
+    <button type="submit">{{ action }}</button>
+    <a href="/">Cancel</a>
+  </form>
+</body>
+</html>
